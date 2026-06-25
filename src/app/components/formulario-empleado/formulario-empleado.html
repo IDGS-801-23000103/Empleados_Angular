@@ -1,0 +1,28 @@
+<fieldset>
+  <legend>Registro</legend>
+
+  <label>No. Empleado</label>
+  <input type="number" [(ngModel)]="numEmpleado" />
+
+  <label>Nombre</label>
+  <input type="text" [(ngModel)]="nombre" />
+
+  <label>Correo</label>
+  <input type="email" [(ngModel)]="correo" />
+
+  <label>Teléfono</label>
+  <input type="text" [(ngModel)]="telefono" />
+
+  <label>Fecha de nacimiento</label>
+  <input type="date" [(ngModel)]="fechaNacimiento" />
+
+  <label>Sexo</label>
+  <div class="radio">
+    <input type="radio" name="sexo" value="Masculino" [(ngModel)]="sexo" /> Masculino
+    <input type="radio" name="sexo" value="Femenino" [(ngModel)]="sexo" /> Femenino
+  </div>
+
+  <button (click)="agregarEmpleado()">
+    {{ servicio.empleadoEditar ? 'Actualizar' : 'Agregar' }}
+  </button>
+</fieldset>

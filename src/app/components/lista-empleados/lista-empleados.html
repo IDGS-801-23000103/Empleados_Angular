@@ -1,0 +1,27 @@
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Nombre</th>
+      <th>Correo</th>
+      <th>Teléfono</th>
+      <th>Fecha</th>
+      <th>Sexo</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emp of (servicio.empleados$ | async); let i = index">
+      <td>{{ emp.numEmpleado }}</td>
+      <td>{{ emp.nombre }}</td>
+      <td>{{ emp.correo }}</td>
+      <td>{{ emp.telefono }}</td>
+      <td>{{ emp.fechaNacimiento }}</td>
+      <td>{{ emp.sexo }}</td>
+      <td>
+        <button class="editar" (click)="editar(emp)">Editar</button>
+        <button class="eliminar" (click)="eliminar(i)">Eliminar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
